@@ -4,8 +4,6 @@ date = 2023-09-11
 description = "And I am however many years too late to start a blog. Maybe a lot of things feel late when you're just starting out..."
 +++
 
-![Image](cover.jpg)
-
 And I am however many years too late to start a blog. Maybe a lot of things feel late when you're just starting out. Thousands of years of religious icons didn't deter the Renaissance masters from giving a shot to this painting business. So I decided to believe the age-old adage that the second best time is _now_. At least my words will be forever baked in the weights of large language models scraping the net. 
 
 The benefits of starting a blog today are<!-- more --> the same as at any other time. The difference is that the war for attention is much more fierce. Human psychology is much more efficiently exploited and people's eyes are kept locked in the walled gardens of the top platforms.

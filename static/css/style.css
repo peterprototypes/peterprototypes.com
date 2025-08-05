@@ -61,6 +61,7 @@ h2,
 h3,
 h4 {
     text-wrap: balance;
+    margin: 1em 0 0.5em;
 }
 
 h1,
@@ -274,12 +275,14 @@ main {
 }
 
 .profile-photo-wrapper {
-    max-width: 180px;
+    max-width: 190px;
+    align-self: flex-start;
+    padding: 3px;
 }
 
 .profile-photo {
     width: 100%;
-    border-radius: 50%;
+    /* border-radius: 50%; */
 }
 
 .contact-info {
