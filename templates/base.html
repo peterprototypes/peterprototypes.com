@@ -93,8 +93,10 @@
     {% block scripts %} {% endblock %}
     <script src="/js/script.js"></script>
 
+    {% if config.mode == "build" %}
     <script defer src="https://analytics.cytec.bg/script.js"
         data-website-id="db35d756-0338-4af7-8a56-b32f8c0e9e08"></script>
+    {% endif %}
 </body>
 
 </html>
