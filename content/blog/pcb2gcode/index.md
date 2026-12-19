@@ -8,7 +8,7 @@ Of all the PCB milling tutorials online, I didn't find one that goes into layout
 
 So, recently, I needed a quick PCB for a snooker scoreboard a friend of mine wanted hacked. The local club started streaming tournaments, and they needed a way to overlay their live scores.
 
-![scoreboard](scoreboard.png)
+![cover](cover.png)
 <!-- more -->
 
 I didn't want to return a hodgepodge of wires, floating resistors and modules. So I made the PCB, containing the additional electronics needed, on my router and while I was at it I wrote this guide. I didn't want to rediscover the whole process again in six months.

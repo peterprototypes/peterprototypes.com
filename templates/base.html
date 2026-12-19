@@ -5,7 +5,19 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <meta property="og:image" content="/img/ProfilePhoto-400.jpg" />
+
+    {% set og_image = "/img/ProfilePhoto-400.jpg" %}
+
+    {# Posts with a co-located cover image use it as their share preview #}
+    {% if page and page.assets %}
+    {% for asset in page.assets %}
+    {% if asset is matching(pat="/cover[.](jpg|png)$") %}
+    {% set_global og_image = asset %}
+    {% endif %}
+    {% endfor %}
+    {% endif %}
+
+    <meta property="og:image" content="{{ get_url(path=og_image) | safe }}" />
 
     {% if page %}
     {% if page.description %}
